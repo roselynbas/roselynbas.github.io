@@ -1,5 +1,5 @@
 # Welcome to Jekyll!
-#
+# Welcome to Roselyn's blog
 # This config file is meant for settings that affect your whole blog.
 #
 # If you need help with YAML syntax, here are some quick references for you:
@@ -11,8 +11,8 @@ description: This is where the description of your site will go. You should chan
 github_username: jph00
 
 # Email and twitter are optional:
-email:
-twitter_username:
+email:roseline.bassey@gmail.com
+twitter_username:@roselynbas77
 
 # Set this to true to get LaTeX math equation support
 use_math:
